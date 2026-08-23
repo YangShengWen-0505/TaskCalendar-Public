@@ -10,3 +10,4 @@
 - `assets/taskcalendar_screenshot_calendar_consistent_dots_9x16.webp`：行事曆畫面截圖。
 
 本儲存庫不存放原始碼、Android App Bundle、keystore、憑證、密碼、API 金鑰或其他敏感資料。
+GitHub Pages deployment initialized.
